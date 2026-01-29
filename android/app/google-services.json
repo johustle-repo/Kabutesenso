@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "838172649421",
+    "firebase_url": "https://kabute-senso-db-default-rtdb.firebaseio.com",
+    "project_id": "kabute-senso-db",
+    "storage_bucket": "kabute-senso-db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:838172649421:android:46fbed1bada7eebed0c684",
+        "android_client_info": {
+          "package_name": "com.example.kabutesenso"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDod-v6NNBgORoeG2uiHVC--rLM1O__DXk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:838172649421:android:d55a7e2c71edd8c9d0c684",
+        "android_client_info": {
+          "package_name": "com.example.kabutesenso_apk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDod-v6NNBgORoeG2uiHVC--rLM1O__DXk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:838172649421:android:2b69fa99bdbe2979d0c684",
+        "android_client_info": {
+          "package_name": "com.example.kabutesenso_v2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDod-v6NNBgORoeG2uiHVC--rLM1O__DXk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
